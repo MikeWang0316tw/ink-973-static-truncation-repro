@@ -1,0 +1,7 @@
+node_modules/
+package-lock.json
+qwen.raw
+qwen.timing
+final.txt
+frames.txt
+*.log

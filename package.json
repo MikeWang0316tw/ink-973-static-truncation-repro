@@ -1,0 +1,10 @@
+{
+  "name": "ink-973-static-truncation-repro",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Deterministic replay of an Ink <Static> last-line truncation (vadimdemedes/ink#973)",
+  "dependencies": {
+    "@xterm/headless": "^5.5.0"
+  }
+}
